@@ -1,17 +1,105 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <section class="hero">
+    <p class="kicker">AI &amp; Software Engineering</p>
+    <h1>Thoughtful software for the humanities and education.</h1>
+    <p class="lede">
+      Hapax Digital is a consultancy building AI tools and custom software for
+      universities, libraries, museums, publishers, and educational
+      organizations — people who care about texts, sources, and learners.
+    </p>
+    <a href="#contact" class="cta">Start a conversation</a>
+  </section>
+
+  <section id="services" aria-labelledby="services-heading">
+    <p class="section-label">Services</p>
+    <h2 id="services-heading">What we do</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>AI integration</h3>
+        <p>
+          Retrieval-augmented search, text analysis pipelines, and evaluation
+          frameworks for working with primary sources, scholarly corpora, and
+          instructional content.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Custom software</h3>
+        <p>
+          Web applications, data infrastructure, and tooling tailored to
+          research projects, digital editions, and ed-tech products — from
+          prototype to production.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Digital humanities</h3>
+        <p>
+          Archive platforms, annotation tools, IIIF workflows, and
+          visualizations that help scholars and the public engage with
+          historical and cultural materials.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Educational technology</h3>
+        <p>
+          Learning platforms, publishing workflows, and AI-assisted teaching
+          tools designed with pedagogy, accessibility, and durability in mind.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Technical strategy</h3>
+        <p>
+          Architectural review, grant-scoping support, and pragmatic guidance
+          for teams navigating AI adoption, vendor decisions, or long-lived
+          digital projects.
+        </p>
+      </article>
+      <article class="card">
+        <h3>Training &amp; workshops</h3>
+        <p>
+          Hands-on sessions on modern web development, working with LLMs, and
+          building sustainable digital projects for non-engineering teams.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-heading">
+    <p class="section-label">About</p>
+    <h2 id="about-heading">A <em>hapax legomenon</em> — said once, and only once.</h2>
+    <div class="prose">
+      <p>
+        In textual scholarship, a <em>hapax legomenon</em> is a word that
+        appears only once in a corpus — the kind of detail that rewards close
+        reading and careful tools. We take the name seriously. Every project is
+        treated as its own problem, shaped by the sources, the users, and the
+        institution behind it.
+      </p>
+      <p>
+        We come from backgrounds in academic technology, digital libraries, and
+        modern software engineering. We build systems that researchers and
+        educators can actually use, maintain, and trust — with clear code,
+        honest estimates, and a bias toward durable over novel.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-heading">
+    <p class="section-label">Contact</p>
+    <h2 id="contact-heading">Let's talk about your project.</h2>
+    <div class="prose">
+      <p>
+        Whether you have a funded grant, an early idea, or an existing system
+        that needs a steady hand, we'd like to hear about it.
+      </p>
+      <p>
+        Email <a href="mailto:hello@hapax.digital">hello@hapax.digital</a> with
+        a short description of what you're working on and what help you're
+        looking for.
+      </p>
+    </div>
+  </section>
+</Layout>
