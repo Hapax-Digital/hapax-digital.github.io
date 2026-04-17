@@ -1,6 +1,6 @@
 # hapax.digital
 
-Marketing site for **Hapax Digital Consulting** — AI and software engineering consulting for the digital humanities and educational technology.
+Marketing site for **Hapax Digital Consulting**: AI and software engineering consulting for the digital humanities and educational technology.
 
 Built with [Astro](https://astro.build/) and deployed to GitHub Pages at [hapax.digital](https://hapax.digital).
 
