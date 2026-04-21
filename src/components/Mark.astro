@@ -1,0 +1,30 @@
+---
+interface Props {
+  size?: number;
+  title?: string;
+  bg?: string;
+  fg?: string;
+  accent?: string;
+}
+
+const {
+  size = 32,
+  title = "Hapax Digital",
+  bg = "var(--ink)",
+  fg = "var(--paper)",
+  accent = "var(--ochre)",
+} = Astro.props;
+---
+
+<svg
+  viewBox="0 0 64 64"
+  width={size}
+  height={size}
+  role="img"
+  aria-label={title}
+  style="display: block; flex-shrink: 0;"
+>
+  <rect width="64" height="64" fill={bg} />
+  <rect x="14" y="14" width="36" height="36" transform="rotate(45 32 32)" fill={fg} />
+  <rect x="24" y="24" width="16" height="16" transform="rotate(45 32 32)" fill={accent} />
+</svg>

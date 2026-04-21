@@ -1,0 +1,41 @@
+---
+interface Props {
+  size?: number;
+  color?: string;
+  accent?: string;
+}
+
+const {
+  size = 22,
+  color = "var(--ink)",
+  accent = "var(--ochre)",
+} = Astro.props;
+---
+
+<span
+  class="wordmark"
+  style={`--wm-size: ${size}px; --wm-color: ${color}; --wm-accent: ${accent};`}
+>
+  <span>hapax</span><span class="dot" aria-hidden="true">·</span><span>digital</span>
+</span>
+
+<style>
+  .wordmark {
+    font-family: var(--sans);
+    font-size: var(--wm-size);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    color: var(--wm-color);
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    line-height: 1;
+  }
+  .wordmark .dot {
+    color: var(--wm-accent);
+    font-weight: 600;
+    padding: 0 0.15em;
+    display: inline-block;
+    transform: translateY(-0.04em);
+  }
+</style>
