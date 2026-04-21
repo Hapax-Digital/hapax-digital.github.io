@@ -22,7 +22,7 @@ const work = [
   },
   {
     client: "snitching.org",
-    title: "Book supplement for Snitching: Criminal Informants and the Erosion of American Justice.",
+    title: "Book supplement for <em>Snitching: Criminal Informants and the Erosion of American Justice</em>.",
     tags: ["WordPress", "CMS"],
   },
 ];
@@ -123,7 +123,7 @@ const principles = [
       {work.map((it) => (
         <div class="work-item">
           <div class="client">{it.client}</div>
-          <div class="title">{it.title}</div>
+          <div class="title" set:html={it.title} />
           <div class="tags">
             {it.tags.map((t) => <span class="tag">{t}</span>)}
           </div>
@@ -164,7 +164,6 @@ const principles = [
         </div>
         <div class="contact-row">
           <a href="mailto:cole@hapax.digital" class="contact-email">cole@hapax.digital</a>
-          <span class="contact-note">We reply within two working days.</span>
         </div>
       </div>
     </div>

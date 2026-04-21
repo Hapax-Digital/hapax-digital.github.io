@@ -63,7 +63,8 @@ a { color: inherit; text-decoration: none; }
   margin: 0 0 10px;
 }
 
-.italic {
+.italic,
+em {
   font-family: var(--serif);
   font-style: italic;
   font-weight: 500;
